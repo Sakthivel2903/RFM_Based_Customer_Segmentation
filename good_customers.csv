@@ -1,0 +1,12 @@
+Customer ID,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Score,Customer_Status
+CUST025,50,1,4295.48,5,2,5,12,Good Customer (Will Visit Next Month)
+CUST062,141,1,3985.9,3,4,5,12,Good Customer (Will Visit Next Month)
+CUST065,35,1,2360.36,5,4,3,12,Good Customer (Will Visit Next Month)
+CUST073,113,1,3288.47,4,4,4,12,Good Customer (Will Visit Next Month)
+CUST074,99,1,3364.43,4,4,5,13,Good Customer (Will Visit Next Month)
+CUST075,121,1,3988.14,3,4,5,12,Good Customer (Will Visit Next Month)
+CUST076,47,1,2458.51,5,4,3,12,Good Customer (Will Visit Next Month)
+CUST078,136,1,3398.56,3,4,5,12,Good Customer (Will Visit Next Month)
+CUST080,53,1,3890.97,4,4,5,13,Good Customer (Will Visit Next Month)
+CUST094,94,1,2573.58,4,5,4,13,Good Customer (Will Visit Next Month)
+CUST098,15,1,2719.12,5,5,4,14,Good Customer (Will Visit Next Month)
